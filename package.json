@@ -4,8 +4,7 @@
   "description": "",
   "main": "index.ujs",
   "scripts": {
-    "start": "nodemon Yh.js"
-  },
+    "start": "nodemon Yh.js"},
   "keywords": [],
   "author": "",
   "license": "ISC",
